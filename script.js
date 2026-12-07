@@ -1,0 +1,4 @@
+document.querySelector('.menu').addEventListener('click',()=>document.querySelector('.nav nav').classList.toggle('open'));
+document.querySelectorAll('.nav nav a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.nav nav').classList.remove('open')));
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('quoteForm').addEventListener('submit',e=>{e.preventDefault();const d=new FormData(e.currentTarget);const msg=['Hello Unique Electricals, I would like to make an enquiry.','Name: '+d.get('name'),'Phone: '+d.get('phone'),'Service: '+d.get('service'),'Details: '+(d.get('details')||'Not provided')].join('\n');window.open('https://wa.me/?text='+encodeURIComponent(msg),'_blank','noopener');});
